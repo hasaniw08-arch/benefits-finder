@@ -16,6 +16,7 @@ android/.idea/
 android/*.iml
 android/.kotlin/
 android/.tools/
+android/keystore.properties
 *.keystore
 *.jks
 
