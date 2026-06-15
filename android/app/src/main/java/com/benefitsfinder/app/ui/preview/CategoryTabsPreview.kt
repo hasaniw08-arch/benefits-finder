@@ -15,7 +15,7 @@ import com.benefitsfinder.app.ui.icon
 import com.benefitsfinder.app.ui.theme.BenefitsFinderTheme
 
 @Composable
-private fun CategoryTabsPreviewContent(selectedIndex: Int = 2) {
+internal fun CategoryTabsPreviewContent(selectedIndex: Int = 2) {
     val categories = BenefitCategory.entries
     val useShortLabels = LocalConfiguration.current.screenWidthDp < 380
 
@@ -64,6 +64,14 @@ private fun CategoryTabs360Preview() {
 @Preview(name = "Tabs 412dp", widthDp = 412, showBackground = true)
 @Composable
 private fun CategoryTabs412Preview() {
+    BenefitsFinderTheme {
+        CategoryTabsPreviewContent(selectedIndex = 2)
+    }
+}
+
+@Preview(name = "Tabs 840dp tablet", widthDp = 840, showBackground = true)
+@Composable
+private fun CategoryTabs840Preview() {
     BenefitsFinderTheme {
         CategoryTabsPreviewContent(selectedIndex = 2)
     }

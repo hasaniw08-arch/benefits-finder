@@ -6,6 +6,7 @@ import androidx.datastore.preferences.core.Preferences
 import androidx.datastore.preferences.core.booleanPreferencesKey
 import androidx.datastore.preferences.core.edit
 import androidx.datastore.preferences.core.stringPreferencesKey
+import androidx.datastore.preferences.core.stringSetPreferencesKey
 import androidx.datastore.preferences.preferencesDataStore
 import com.benefitsfinder.app.ui.BenefitCategory
 import dagger.hilt.android.qualifiers.ApplicationContext
@@ -23,6 +24,7 @@ data class UserPreferencesState(
     val disabled: Boolean = false,
     val lowIncome: Boolean = false,
     val unemployed: Boolean = false,
+    val favoriteProgramIds: List<String> = emptyList(),
 )
 
 @Singleton
@@ -36,6 +38,7 @@ class UserPreferences @Inject constructor(
         val DISABLED = booleanPreferencesKey("disabled")
         val LOW_INCOME = booleanPreferencesKey("low_income")
         val UNEMPLOYED = booleanPreferencesKey("unemployed")
+        val FAVORITES = stringSetPreferencesKey("favorite_program_ids")
     }
 
     val preferences: Flow<UserPreferencesState> = context.dataStore.data.map { prefs ->
@@ -46,6 +49,7 @@ class UserPreferences @Inject constructor(
             disabled = prefs[Keys.DISABLED] ?: false,
             lowIncome = prefs[Keys.LOW_INCOME] ?: false,
             unemployed = prefs[Keys.UNEMPLOYED] ?: false,
+            favoriteProgramIds = prefs[Keys.FAVORITES]?.toList().orEmpty(),
         )
     }
 
@@ -57,6 +61,7 @@ class UserPreferences @Inject constructor(
             prefs[Keys.DISABLED] = state.disabled
             prefs[Keys.LOW_INCOME] = state.lowIncome
             prefs[Keys.UNEMPLOYED] = state.unemployed
+            prefs[Keys.FAVORITES] = state.favoriteProgramIds.toSet()
         }
     }
 }

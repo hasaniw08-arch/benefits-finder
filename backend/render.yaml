@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: benefits-finder-api
+    runtime: python
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: VA_SANDBOX
+        value: "true"
+      - key: CORS_ORIGINS
+        value: "*"
+      - key: DATABASE_PATH
+        value: /var/data/users.db
+    disk:
+      name: benefits-data
+      mountPath: /var/data
+      sizeGB: 1

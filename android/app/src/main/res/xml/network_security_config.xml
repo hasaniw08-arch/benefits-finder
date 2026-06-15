@@ -1,9 +1,9 @@
-<?xml version="1.0" encoding="utf-8"?>
-<network-security-config>
-    <!-- Allow HTTP for local dev backends (emulator, LAN IP, localhost). Use HTTPS in production. -->
-    <base-config cleartextTrafficPermitted="true">
-        <trust-anchors>
-            <certificates src="system" />
-        </trust-anchors>
-    </base-config>
-</network-security-config>
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- Production/staging: HTTPS only. Dev flavor overrides in src/dev/res/xml. -->
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>

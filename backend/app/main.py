@@ -1,15 +1,35 @@
 ﻿from __future__ import annotations
-from fastapi import FastAPI, HTTPException, Query
+from fastapi import Depends, FastAPI, Header, HTTPException, Query
 from fastapi.middleware.cors import CORSMiddleware
 from app.catalog import get_program_by_id, load_catalog
+from app.config import settings
+from app.db import init_db
 from app.filters import VALID_CATEGORIES, active_tags_from_toggles, collect_service_links, filter_programs
-from app.schemas import BenefitsResponse, ContextResponse, LocationResponse
+from app.schemas import (
+    AnonymousUserResponse,
+    BenefitsResponse,
+    ContextResponse,
+    LocationResponse,
+    UserPreferencesPayload,
+    UserPreferencesResponse,
+)
 from app.services.va_benefits_ref import fetch_va_benefit_types
 from app.services.va_client import fetch_nearby_facilities
 from app.services.zip_resolver import resolve_location
+from app import user_prefs
 
-app = FastAPI(title="Benefits Finder API", version="1.1.0")
-app.add_middleware(CORSMiddleware, allow_origins=["*"], allow_credentials=True, allow_methods=["*"], allow_headers=["*"])
+app = FastAPI(title="Benefits Finder API", version="1.2.0")
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=settings.cors_origin_list,
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
+
+@app.on_event("startup")
+async def on_startup():
+    init_db()
 LOCATION_WARNING = "Showing federal programs only — ZIP not recognized. Enter a valid U.S. ZIP code for state-specific results."
 
 def _state_code_from_location(location: LocationResponse) -> str | None:
@@ -94,3 +114,28 @@ async def get_benefit_detail(program_id: str, zip: str = Query(min_length=5, max
         raise HTTPException(status_code=404, detail="Program not found")
     location = await resolve_location(zip_code)
     return {"zip": zip_code, "location": location, "location_warning": _location_warning(location), "program": program}
+
+def _require_user_id(x_user_id: str | None = Header(default=None, alias="X-User-Id")) -> str:
+    if not x_user_id or not x_user_id.strip():
+        raise HTTPException(status_code=401, detail="Missing X-User-Id header")
+    return x_user_id.strip()
+
+@app.post("/v1/users/anonymous", response_model=AnonymousUserResponse)
+async def create_anonymous_user():
+    user_id = user_prefs.create_anonymous_user()
+    return AnonymousUserResponse(user_id=user_id)
+
+@app.get("/v1/users/me/preferences", response_model=UserPreferencesResponse)
+async def get_user_preferences(user_id: str = Depends(_require_user_id)):
+    prefs = user_prefs.get_preferences(user_id)
+    if prefs is None:
+        raise HTTPException(status_code=404, detail="Preferences not found")
+    return UserPreferencesResponse(**prefs)
+
+@app.put("/v1/users/me/preferences", response_model=UserPreferencesResponse)
+async def put_user_preferences(payload: UserPreferencesPayload, user_id: str = Depends(_require_user_id)):
+    try:
+        saved = user_prefs.save_preferences(user_id, payload.model_dump())
+    except ValueError as exc:
+        raise HTTPException(status_code=400, detail=str(exc)) from exc
+    return UserPreferencesResponse(**saved)

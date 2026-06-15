@@ -49,3 +49,18 @@ class BenefitsResponse(BaseModel):
         "This app provides information only, not legal or benefits advice. "
         "Verify eligibility on official government sites."
     )
+
+class UserPreferencesPayload(BaseModel):
+    zip_code: str = ""
+    category: str = "benefits"
+    veteran: bool = False
+    disabled: bool = False
+    low_income: bool = False
+    unemployed: bool = False
+    favorite_program_ids: list[str] = Field(default_factory=list)
+
+class UserPreferencesResponse(UserPreferencesPayload):
+    updated_at: str | None = None
+
+class AnonymousUserResponse(BaseModel):
+    user_id: str

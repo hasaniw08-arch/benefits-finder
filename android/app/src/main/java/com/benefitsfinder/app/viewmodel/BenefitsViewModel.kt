@@ -3,6 +3,7 @@
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.benefitsfinder.app.data.BenefitsRepository
+import com.benefitsfinder.app.data.PreferencesSyncRepository
 import com.benefitsfinder.app.data.UserPreferences
 import com.benefitsfinder.app.data.UserPreferencesState
 import com.benefitsfinder.app.data.model.BenefitProgram
@@ -28,6 +29,7 @@ data class BenefitsUiState(
     val disabled: Boolean = false,
     val lowIncome: Boolean = false,
     val unemployed: Boolean = false,
+    val favoriteProgramIds: List<String> = emptyList(),
     val location: LocationResponse? = null,
     val programs: List<BenefitProgram> = emptyList(),
     val serviceLinks: List<ServiceLink> = emptyList(),
@@ -44,6 +46,7 @@ data class BenefitsUiState(
 class BenefitsViewModel @Inject constructor(
     private val repository: BenefitsRepository,
     private val userPreferences: UserPreferences,
+    private val preferencesSync: PreferencesSyncRepository,
 ) : ViewModel() {
 
     private val _uiState = MutableStateFlow(BenefitsUiState())
@@ -57,6 +60,9 @@ class BenefitsViewModel @Inject constructor(
 
     init {
         viewModelScope.launch {
+            preferencesSync.pullRemotePreferences()?.let { remote ->
+                userPreferences.save(remote)
+            }
             userPreferences.preferences.collect { prefs ->
                 _uiState.update {
                     it.copy(
@@ -66,6 +72,7 @@ class BenefitsViewModel @Inject constructor(
                         disabled = prefs.disabled,
                         lowIncome = prefs.lowIncome,
                         unemployed = prefs.unemployed,
+                        favoriteProgramIds = prefs.favoriteProgramIds,
                     )
                 }
                 if (prefs.zipCode.length == 5) {
@@ -144,16 +151,17 @@ class BenefitsViewModel @Inject constructor(
         val state = _uiState.value
         if (state.zipCode.length != 5 && !force) return
         viewModelScope.launch {
-            userPreferences.save(
-                UserPreferencesState(
-                    zipCode = state.zipCode,
-                    category = state.category,
-                    veteran = state.veteran,
-                    disabled = state.disabled,
-                    lowIncome = state.lowIncome,
-                    unemployed = state.unemployed,
-                )
+            val prefs = UserPreferencesState(
+                zipCode = state.zipCode,
+                category = state.category,
+                veteran = state.veteran,
+                disabled = state.disabled,
+                lowIncome = state.lowIncome,
+                unemployed = state.unemployed,
+                favoriteProgramIds = state.favoriteProgramIds,
             )
+            userPreferences.save(prefs)
+            preferencesSync.pushPreferences(prefs)
             if (state.zipCode.length == 5) {
                 loadBenefits(state.zipCode)
             }
