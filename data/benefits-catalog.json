@@ -1,0 +1,628 @@
+{
+  "programs": [
+    {
+      "id": "va-disability-compensation",
+      "title": "VA Disability Compensation",
+      "category": "compensation",
+      "tags": ["veteran", "disabled"],
+      "levels": ["federal"],
+      "states": ["ALL"],
+      "summary": "Monthly tax-free payment for veterans with service-connected disabilities.",
+      "links": [
+        { "label": "Apply on VA.gov", "url": "https://www.va.gov/disability/" },
+        { "label": "Check claim status", "url": "https://www.va.gov/claim-or-appeal-status/" }
+      ]
+    },
+    {
+      "id": "va-pension",
+      "title": "VA Pension (Aid and Attendance)",
+      "category": "pay",
+      "tags": ["veteran", "disabled", "low_income"],
+      "levels": ["federal"],
+      "states": ["ALL"],
+      "summary": "Tax-free monetary benefit for wartime veterans with limited income who are permanently disabled.",
+      "links": [
+        { "label": "Learn about VA pension", "url": "https://www.va.gov/pension/" },
+        { "label": "Apply on VA.gov", "url": "https://www.va.gov/pension/apply-for-veteran-pension-form-21p-527ez/" }
+      ]
+    },
+    {
+      "id": "va-health-care",
+      "title": "VA Health Care",
+      "category": "medical",
+      "tags": ["veteran"],
+      "levels": ["federal"],
+      "states": ["ALL"],
+      "summary": "Comprehensive medical services for eligible veterans at VA medical centers and clinics.",
+      "links": [
+        { "label": "Apply for VA health care", "url": "https://www.va.gov/health-care/apply/application/introduction" },
+        { "label": "Find VA medical center", "url": "https://www.va.gov/find-locations/?facilityType=health" }
+      ]
+    },
+    {
+      "id": "va-community-care",
+      "title": "VA Community Care",
+      "category": "medical",
+      "tags": ["veteran"],
+      "levels": ["federal"],
+      "states": ["ALL"],
+      "summary": "Care in your community when VA facilities are unavailable or impractical.",
+      "links": [
+        { "label": "Community care overview", "url": "https://www.va.gov/communitycare/" },
+        { "label": "Eligibility and access", "url": "https://www.va.gov/COMMUNITYCARE/programs/veterans/index.asp" }
+      ]
+    },
+    {
+      "id": "va-vet-centers",
+      "title": "VA Vet Centers",
+      "category": "medical",
+      "tags": ["veteran"],
+      "levels": ["federal"],
+      "states": ["ALL"],
+      "summary": "Community-based counseling for veterans, service members, and families.",
+      "links": [
+        { "label": "Find a Vet Center", "url": "https://www.va.gov/find-locations/?facilityType=vet_center" },
+        { "label": "Vet Center services", "url": "https://www.vetcenter.va.gov/" }
+      ]
+    },
+    {
+      "id": "va-mental-health",
+      "title": "VA Mental Health Services",
+      "category": "medical",
+      "tags": ["veteran", "disabled"],
+      "levels": ["federal"],
+      "states": ["ALL"],
+      "summary": "Mental health treatment including PTSD, depression, and substance use support.",
+      "links": [
+        { "label": "Mental health care", "url": "https://www.va.gov/health-care/health-needs-conditions/mental-health/" },
+        { "label": "Crisis Line (988, press 1)", "url": "https://www.veteranscrisisline.net/" }
+      ]
+    },
+    {
+      "id": "va-education-gi-bill",
+      "title": "GI Bill Education Benefits",
+      "category": "benefits",
+      "tags": ["veteran"],
+      "levels": ["federal"],
+      "states": ["ALL"],
+      "summary": "Education assistance for veterans and eligible dependents.",
+      "links": [
+        { "label": "GI Bill overview", "url": "https://www.va.gov/education/about-gi-bill-benefits/" },
+        { "label": "Apply for benefits", "url": "https://www.va.gov/education/how-to-apply/" }
+      ]
+    },
+    {
+      "id": "va-vocational-rehab",
+      "title": "Veteran Readiness and Employment (VR&E)",
+      "category": "benefits",
+      "tags": ["veteran", "disabled", "unemployed"],
+      "levels": ["federal"],
+      "states": ["ALL"],
+      "summary": "Job training, employment accommodations, and career counseling for veterans with service-connected disabilities.",
+      "links": [
+        { "label": "VR&E program", "url": "https://www.va.gov/careers-employment/vocational-rehabilitation/" },
+        { "label": "Apply for VR&E", "url": "https://www.va.gov/careers-employment/vocational-rehabilitation/how-to-apply/" }
+      ]
+    },
+    {
+      "id": "va-home-loan",
+      "title": "VA Home Loan Guaranty",
+      "category": "benefits",
+      "tags": ["veteran"],
+      "levels": ["federal"],
+      "states": ["ALL"],
+      "summary": "Help veterans buy, build, or refinance a home with favorable loan terms.",
+      "links": [
+        { "label": "VA home loans", "url": "https://www.va.gov/housing-assistance/home-loans/" },
+        { "label": "Apply for COE", "url": "https://www.va.gov/housing-assistance/home-loans/how-to-apply/" }
+      ]
+    },
+    {
+      "id": "va-burial-benefits",
+      "title": "VA Burial and Memorial Benefits",
+      "category": "benefits",
+      "tags": ["veteran"],
+      "levels": ["federal"],
+      "states": ["ALL"],
+      "summary": "Burial allowances, headstones, markers, and cemetery plots for eligible veterans.",
+      "links": [
+        { "label": "Burial benefits", "url": "https://www.va.gov/burials-memorials/" },
+        { "label": "Find VA cemetery", "url": "https://www.va.gov/find-locations/?facilityType=cemetery" }
+      ]
+    },
+    {
+      "id": "va-survivors-pension",
+      "title": "Survivors Pension (DIC)",
+      "category": "pay",
+      "tags": ["veteran", "low_income"],
+      "levels": ["federal"],
+      "states": ["ALL"],
+      "summary": "Tax-free monetary benefit for surviving spouses and dependents of veterans.",
+      "links": [
+        { "label": "Survivors benefits", "url": "https://www.va.gov/family-and-caregiver-benefits/survivor-compensation/" },
+        { "label": "Apply for DIC", "url": "https://www.va.gov/disability/dependency-indemnity-compensation/" }
+      ]
+    },
+    {
+      "id": "va-caregiver-support",
+      "title": "Program of Comprehensive Assistance for Family Caregivers",
+      "category": "benefits",
+      "tags": ["veteran", "disabled"],
+      "levels": ["federal"],
+      "states": ["ALL"],
+      "summary": "Support and stipends for caregivers of eligible veterans.",
+      "links": [
+        { "label": "Caregiver support", "url": "https://www.va.gov/family-and-caregiver-benefits/caregiver-assistance/" },
+        { "label": "Apply for caregiver program", "url": "https://www.va.gov/family-and-caregiver-benefits/caregiver-assistance/comprehensive-assistance-family-caregivers/" }
+      ]
+    },
+    {
+      "id": "hud-section-8",
+      "title": "HUD Housing Choice Voucher (Section 8)",
+      "category": "benefits",
+      "tags": ["low_income", "disabled"],
+      "levels": ["federal"],
+      "states": ["ALL"],
+      "summary": "Rental assistance for very low-income families, elderly, and disabled persons.",
+      "links": [
+        { "label": "HUD rental assistance", "url": "https://www.hud.gov/topics/rental_assistance" },
+        { "label": "Find local PHA", "url": "https://www.hud.gov/program_offices/public_indian_housing/pha/contacts" }
+      ]
+    },
+    {
+      "id": "hud-public-housing",
+      "title": "HUD Public Housing",
+      "category": "benefits",
+      "tags": ["low_income", "disabled", "unemployed"],
+      "levels": ["federal"],
+      "states": ["ALL"],
+      "summary": "Affordable rental housing owned and operated by local public housing agencies.",
+      "links": [
+        { "label": "Public housing program", "url": "https://www.hud.gov/topics/rental_assistance/phprog" },
+        { "label": "Contact local PHA", "url": "https://www.hud.gov/program_offices/public_indian_housing/pha/contacts" }
+      ]
+    },
+    {
+      "id": "hud-shelter-plus-care",
+      "title": "HUD Shelter Plus Care",
+      "category": "benefits",
+      "tags": ["low_income", "disabled", "unemployed"],
+      "levels": ["federal"],
+      "states": ["ALL"],
+      "summary": "Rental assistance for homeless persons with disabilities.",
+      "links": [
+        { "label": "Homeless assistance", "url": "https://www.hud.gov/homelessness" },
+        { "label": "Find local resources", "url": "https://www.hudexchange.info/" }
+      ]
+    },
+    {
+      "id": "hud-homelessness-prevention",
+      "title": "HUD Emergency Solutions Grants",
+      "category": "benefits",
+      "tags": ["low_income", "unemployed"],
+      "levels": ["federal"],
+      "states": ["ALL"],
+      "summary": "Emergency shelter, homelessness prevention, and rapid re-housing assistance.",
+      "links": [
+        { "label": "ESG program", "url": "https://www.hud.gov/homelessness/esg" },
+        { "label": "Continuum of Care", "url": "https://www.hudexchange.info/programs/coc/" }
+      ]
+    },
+    {
+      "id": "hud-fair-housing",
+      "title": "HUD Fair Housing Assistance",
+      "category": "benefits",
+      "tags": ["disabled", "low_income"],
+      "levels": ["federal"],
+      "states": ["ALL"],
+      "summary": "Protection against housing discrimination including disability accommodations.",
+      "links": [
+        { "label": "Fair housing", "url": "https://www.hud.gov/program_offices/fair_housing_equal_opp" },
+        { "label": "File a complaint", "url": "https://www.hud.gov/program_offices/fair_housing_equal_opp/online-complaint" }
+      ]
+    },
+    {
+      "id": "snap",
+      "title": "SNAP (Food Stamps)",
+      "category": "benefits",
+      "tags": ["low_income", "unemployed"],
+      "levels": ["federal"],
+      "states": ["ALL"],
+      "summary": "Monthly food assistance for eligible low-income individuals and families.",
+      "links": [
+        { "label": "SNAP on Benefits.gov", "url": "https://www.benefits.gov/benefit/361" },
+        { "label": "Find state office", "url": "https://www.fns.usda.gov/snap/state-directory" }
+      ]
+    },
+    {
+      "id": "tanf",
+      "title": "TANF (Temporary Assistance for Needy Families)",
+      "category": "pay",
+      "tags": ["low_income", "unemployed"],
+      "levels": ["federal"],
+      "states": ["ALL"],
+      "summary": "Cash assistance and support services for families with children in need.",
+      "links": [
+        { "label": "TANF on Benefits.gov", "url": "https://www.benefits.gov/benefit/613" },
+        { "label": "Find state TANF", "url": "https://www.acf.hhs.gov/ofa/programs/tanf" }
+      ]
+    },
+    {
+      "id": "ssi",
+      "title": "Supplemental Security Income (SSI)",
+      "category": "pay",
+      "tags": ["disabled", "low_income"],
+      "levels": ["federal"],
+      "states": ["ALL"],
+      "summary": "Monthly payments for aged, blind, or disabled people with limited income and resources.",
+      "links": [
+        { "label": "SSI overview", "url": "https://www.ssa.gov/ssi/" },
+        { "label": "Apply for SSI", "url": "https://www.ssa.gov/apply/" }
+      ]
+    },
+    {
+      "id": "ssdi",
+      "title": "Social Security Disability Insurance (SSDI)",
+      "category": "compensation",
+      "tags": ["disabled", "unemployed"],
+      "levels": ["federal"],
+      "states": ["ALL"],
+      "summary": "Benefits for workers who can no longer work due to a qualifying disability.",
+      "links": [
+        { "label": "SSDI overview", "url": "https://www.ssa.gov/disability/" },
+        { "label": "Apply for disability", "url": "https://www.ssa.gov/applyfordisability/" }
+      ]
+    },
+    {
+      "id": "unemployment-insurance",
+      "title": "Unemployment Insurance",
+      "category": "pay",
+      "tags": ["unemployed"],
+      "levels": ["federal", "state"],
+      "states": ["ALL"],
+      "summary": "Temporary financial assistance for workers who lost employment through no fault of their own.",
+      "links": [
+        { "label": "Unemployment on Benefits.gov", "url": "https://www.benefits.gov/benefit/866" },
+        { "label": "Find state UI office", "url": "https://www.dol.gov/general/location" }
+      ]
+    },
+    {
+      "id": "medicaid",
+      "title": "Medicaid",
+      "category": "medical",
+      "tags": ["low_income", "disabled"],
+      "levels": ["federal", "state"],
+      "states": ["ALL"],
+      "summary": "Free or low-cost health coverage for eligible low-income adults, children, and people with disabilities.",
+      "links": [
+        { "label": "Medicaid on Benefits.gov", "url": "https://www.benefits.gov/benefit/1349" },
+        { "label": "Healthcare.gov", "url": "https://www.healthcare.gov/medicaid-chip/" }
+      ]
+    },
+    {
+      "id": "medicare-extra-help",
+      "title": "Medicare Extra Help (Part D)",
+      "category": "medical",
+      "tags": ["low_income", "disabled"],
+      "levels": ["federal"],
+      "states": ["ALL"],
+      "summary": "Help paying Medicare prescription drug plan premiums, deductibles, and copayments.",
+      "links": [
+        { "label": "Extra Help program", "url": "https://www.ssa.gov/medicare/part-d-extra-help" },
+        { "label": "Apply for Extra Help", "url": "https://www.ssa.gov/medicare/part-d-extra-help/apply" }
+      ]
+    },
+    {
+      "id": "chip",
+      "title": "Children's Health Insurance Program (CHIP)",
+      "category": "medical",
+      "tags": ["low_income"],
+      "levels": ["federal", "state"],
+      "states": ["ALL"],
+      "summary": "Low-cost health coverage for children in families that earn too much for Medicaid.",
+      "links": [
+        { "label": "CHIP on Benefits.gov", "url": "https://www.benefits.gov/benefit/597" },
+        { "label": "Healthcare.gov CHIP", "url": "https://www.healthcare.gov/medicaid-chip/childrens-health-insurance-program/" }
+      ]
+    },
+    {
+      "id": "wic",
+      "title": "WIC (Women, Infants, and Children)",
+      "category": "benefits",
+      "tags": ["low_income"],
+      "levels": ["federal"],
+      "states": ["ALL"],
+      "summary": "Nutrition education, breastfeeding support, and supplemental foods for eligible families.",
+      "links": [
+        { "label": "WIC program", "url": "https://www.fns.usda.gov/wic" },
+        { "label": "Find WIC clinic", "url": "https://www.fns.usda.gov/wic/wic-contacts" }
+      ]
+    },
+    {
+      "id": "liheap",
+      "title": "LIHEAP (Energy Assistance)",
+      "category": "benefits",
+      "tags": ["low_income", "unemployed"],
+      "levels": ["federal", "state"],
+      "states": ["ALL"],
+      "summary": "Help with home energy bills, energy crises, weatherization, and minor energy-related repairs.",
+      "links": [
+        { "label": "LIHEAP on Benefits.gov", "url": "https://www.benefits.gov/benefit/623" },
+        { "label": "Find state LIHEAP", "url": "https://www.acf.hhs.gov/ocs/liheap-state-and-territory-contact-list" }
+      ]
+    },
+    {
+      "id": "eitc",
+      "title": "Earned Income Tax Credit (EITC)",
+      "category": "pay",
+      "tags": ["low_income", "unemployed"],
+      "levels": ["federal"],
+      "states": ["ALL"],
+      "summary": "Refundable tax credit for low- to moderate-income working individuals and families.",
+      "links": [
+        { "label": "EITC on IRS.gov", "url": "https://www.irs.gov/credits-deductions/individuals/earned-income-tax-credit-eitc" },
+        { "label": "Free tax help (VITA)", "url": "https://www.irs.gov/individuals/free-tax-return-preparation-for-qualifying-taxpayers" }
+      ]
+    },
+    {
+      "id": "workforce-innovation",
+      "title": "Workforce Innovation and Opportunity Act (WIOA)",
+      "category": "benefits",
+      "tags": ["unemployed", "disabled", "veteran"],
+      "levels": ["federal"],
+      "states": ["ALL"],
+      "summary": "Job training, career counseling, and employment services through American Job Centers.",
+      "links": [
+        { "label": "CareerOneStop", "url": "https://www.careeronestop.org/" },
+        { "label": "Find American Job Center", "url": "https://www.careeronestop.org/LocalHelp/AmericanJobCenters/find-american-job-centers.aspx" }
+      ]
+    },
+    {
+      "id": "va-transition-assistance",
+      "title": "Transition Assistance Program (TAP)",
+      "category": "benefits",
+      "tags": ["veteran", "unemployed"],
+      "levels": ["federal"],
+      "states": ["ALL"],
+      "summary": "Employment and transition resources for service members leaving active duty.",
+      "links": [
+        { "label": "TAP for veterans", "url": "https://www.benefits.gov/benefit/879" },
+        { "label": "VA employment resources", "url": "https://www.va.gov/careers-employment/" }
+      ]
+    },
+    {
+      "id": "va-homeless-programs",
+      "title": "VA Homeless Programs",
+      "category": "benefits",
+      "tags": ["veteran", "low_income", "unemployed"],
+      "levels": ["federal"],
+      "states": ["ALL"],
+      "summary": "Housing and supportive services for veterans experiencing or at risk of homelessness.",
+      "links": [
+        { "label": "VA homeless programs", "url": "https://www.va.gov/homeless/" },
+        { "label": "National Call Center", "url": "https://www.va.gov/homeless/nationalcallcenter.asp" }
+      ]
+    },
+    {
+      "id": "vocational-rehab-state",
+      "title": "State Vocational Rehabilitation",
+      "category": "benefits",
+      "tags": ["disabled", "unemployed"],
+      "levels": ["state"],
+      "states": ["ALL"],
+      "summary": "State-run services to help people with disabilities prepare for, obtain, and maintain employment.",
+      "links": [
+        { "label": "Find state VR agency", "url": "https://rsa.ed.gov/about/states" },
+        { "label": "VR on Benefits.gov", "url": "https://www.benefits.gov/benefit/875" }
+      ]
+    },
+    {
+      "id": "va-benefits-office",
+      "title": "VA Regional Benefits Office",
+      "category": "benefits",
+      "tags": ["veteran"],
+      "levels": ["federal"],
+      "states": ["ALL"],
+      "summary": "In-person help with VA benefits claims, appeals, and enrollment.",
+      "links": [
+        { "label": "Find benefits office", "url": "https://www.va.gov/find-locations/?facilityType=benefits" },
+        { "label": "Contact VA", "url": "https://www.va.gov/contact-us/" }
+      ]
+    },
+    {
+      "id": "hud-counseling",
+      "title": "HUD Housing Counseling",
+      "category": "benefits",
+      "tags": ["low_income", "unemployed"],
+      "levels": ["federal"],
+      "states": ["ALL"],
+      "summary": "Free or low-cost advice on buying a home, renting, defaults, foreclosures, and credit issues.",
+      "links": [
+        { "label": "Housing counseling", "url": "https://www.hud.gov/counseling" },
+        { "label": "Find a counselor", "url": "https://www.hud.gov/program_offices/housing/sfh/hcc/hcc_home" }
+      ]
+    },
+    {
+      "id": "va-special-monthly-compensation",
+      "title": "VA Special Monthly Compensation",
+      "category": "compensation",
+      "tags": ["veteran", "disabled"],
+      "levels": ["federal"],
+      "states": ["ALL"],
+      "summary": "Additional tax-free compensation for veterans with specific severe disabilities.",
+      "links": [
+        { "label": "Special monthly compensation", "url": "https://www.va.gov/disability/compensation-rates/special-monthly-compensation-rates/" },
+        { "label": "Apply for disability", "url": "https://www.va.gov/disability/how-to-file-claim/" }
+      ]
+    },
+    {
+      "id": "va-clothing-allowance",
+      "title": "VA Clothing Allowance",
+      "category": "compensation",
+      "tags": ["veteran", "disabled"],
+      "levels": ["federal"],
+      "states": ["ALL"],
+      "summary": "Annual allowance for veterans who use prosthetic or orthopedic appliances that damage clothing.",
+      "links": [
+        { "label": "Clothing allowance", "url": "https://www.va.gov/disability/compensation-rates/special-monthly-compensation-rates/clothing-allowance/" },
+        { "label": "Apply on VA.gov", "url": "https://www.va.gov/disability/how-to-file-claim/" }
+      ]
+    },
+    {
+      "id": "va-automobile-allowance",
+      "title": "VA Automobile Allowance and Adaptive Equipment",
+      "category": "compensation",
+      "tags": ["veteran", "disabled"],
+      "levels": ["federal"],
+      "states": ["ALL"],
+      "summary": "One-time payment toward an automobile and adaptive equipment for qualifying disabilities.",
+      "links": [
+        { "label": "Automobile allowance", "url": "https://www.va.gov/disability/compensation-rates/special-monthly-compensation-rates/automobile-allowance/" },
+        { "label": "Apply on VA.gov", "url": "https://www.va.gov/disability/how-to-file-claim/" }
+      ]
+    },
+    {
+      "id": "workers-comp-federal",
+      "title": "Federal Workers' Compensation (FECA)",
+      "category": "compensation",
+      "tags": ["disabled", "unemployed"],
+      "levels": ["federal"],
+      "states": ["ALL"],
+      "summary": "Benefits for federal employees injured on the job, including wage replacement and medical care.",
+      "links": [
+        { "label": "FECA program", "url": "https://www.dol.gov/agencies/owcp/dfec" },
+        { "label": "File a claim", "url": "https://www.dol.gov/agencies/owcp/dfec/claims" }
+      ]
+    },
+    {
+      "id": "va-dental-care",
+      "title": "VA Dental Care",
+      "category": "medical",
+      "tags": ["veteran", "disabled"],
+      "levels": ["federal"],
+      "states": ["ALL"],
+      "summary": "Dental services for eligible veterans based on service-connected disability and other criteria.",
+      "links": [
+        { "label": "VA dental care", "url": "https://www.va.gov/health-care/about-va-health-benefits/dental-care/" },
+        { "label": "Eligibility", "url": "https://www.va.gov/health-care/about-va-health-benefits/dental-care/dental-insurance/" }
+      ]
+    },
+    {
+      "id": "va-vision-hearing",
+      "title": "VA Vision and Hearing Services",
+      "category": "medical",
+      "tags": ["veteran", "disabled"],
+      "levels": ["federal"],
+      "states": ["ALL"],
+      "summary": "Eye exams, glasses, hearing aids, and related care for eligible veterans.",
+      "links": [
+        { "label": "Vision care", "url": "https://www.va.gov/health-care/about-va-health-benefits/vision-care/" },
+        { "label": "Hearing aids", "url": "https://www.va.gov/health-care/about-va-health-benefits/hearing-aids/" }
+      ]
+    },
+    {
+      "id": "va-telehealth",
+      "title": "VA Telehealth Services",
+      "category": "medical",
+      "tags": ["veteran", "disabled"],
+      "levels": ["federal"],
+      "states": ["ALL"],
+      "summary": "Remote medical appointments and monitoring from home.",
+      "links": [
+        { "label": "VA telehealth", "url": "https://telehealth.va.gov/" },
+        { "label": "Get started", "url": "https://www.va.gov/health-care/about-va-health-benefits/telehealth/" }
+      ]
+    },
+    {
+      "id": "benefits-gov-finder",
+      "title": "Benefits.gov Benefit Finder",
+      "category": "benefits",
+      "tags": ["veteran", "disabled", "low_income", "unemployed"],
+      "levels": ["federal"],
+      "states": ["ALL"],
+      "summary": "Official questionnaire to find federal and state benefits you may qualify for.",
+      "links": [
+        { "label": "Start Benefit Finder", "url": "https://www.benefits.gov/benefit-finder" },
+        { "label": "Browse by state", "url": "https://www.benefits.gov/states" }
+      ]
+    },
+    {
+      "id": "va-state-virginia",
+      "title": "Virginia Department of Veterans Services",
+      "category": "benefits",
+      "tags": ["veteran"],
+      "levels": ["state"],
+      "states": ["VA"],
+      "summary": "State benefits, claims assistance, and veteran service offices in Virginia.",
+      "links": [
+        { "label": "Virginia DVS", "url": "https://www.dvs.virginia.gov/" },
+        { "label": "Find service office", "url": "https://www.dvs.virginia.gov/benefits-services/find-an-office" }
+      ]
+    },
+    {
+      "id": "va-state-california",
+      "title": "CalVet California Veterans Services",
+      "category": "benefits",
+      "tags": ["veteran"],
+      "levels": ["state"],
+      "states": ["CA"],
+      "summary": "California state veterans benefits including home loans, education, and employment.",
+      "links": [
+        { "label": "CalVet", "url": "https://www.calvet.ca.gov/" },
+        { "label": "Benefits guide", "url": "https://www.calvet.ca.gov/VetServices/Pages/Benefits-Overview.aspx" }
+      ]
+    },
+    {
+      "id": "hud-virginia-housing",
+      "title": "Virginia HUD Housing Resources",
+      "category": "benefits",
+      "tags": ["low_income", "disabled"],
+      "levels": ["state"],
+      "states": ["VA"],
+      "summary": "Virginia-specific HUD housing programs and local housing authority contacts.",
+      "links": [
+        { "label": "Virginia HUD office", "url": "https://www.hud.gov/states/virginia" },
+        { "label": "Virginia housing search", "url": "https://www.virginiahousing.com/" }
+      ]
+    },
+    {
+      "id": "hud-california-housing",
+      "title": "California HUD Housing Resources",
+      "category": "benefits",
+      "tags": ["low_income", "disabled"],
+      "levels": ["state"],
+      "states": ["CA"],
+      "summary": "California HUD programs including Section 8 and affordable housing resources.",
+      "links": [
+        { "label": "California HUD office", "url": "https://www.hud.gov/states/california" },
+        { "label": "HCD affordable housing", "url": "https://www.hcd.ca.gov/" }
+      ]
+    },
+    {
+      "id": "va-federal-employment",
+      "title": "Veterans Preference in Federal Hiring",
+      "category": "benefits",
+      "tags": ["veteran", "unemployed"],
+      "levels": ["federal"],
+      "states": ["ALL"],
+      "summary": "Priority consideration for veterans in federal government job appointments.",
+      "links": [
+        { "label": "Veterans preference", "url": "https://www.opm.gov/policy-data-oversight/veterans-services/vet-guide/" },
+        { "label": "USAJOBS for veterans", "url": "https://www.usajobs.gov/Help/working-in-government/unique-hiring-paths/veterans/" }
+      ]
+    },
+    {
+      "id": "va-small-business",
+      "title": "VA Veteran-Owned Small Business Support",
+      "category": "benefits",
+      "tags": ["veteran", "unemployed"],
+      "levels": ["federal"],
+      "states": ["ALL"],
+      "summary": "Resources for veteran entrepreneurs including VOSB/SDVOSB certification.",
+      "links": [
+        { "label": "Office of Small Business Programs", "url": "https://www.va.gov/osdbu/" },
+        { "label": "Veteran entrepreneurship", "url": "https://www.sba.gov/business-guide/grow-your-business/veteran-owned-businesses" }
+      ]
+    }
+  ]
+}

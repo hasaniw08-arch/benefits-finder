@@ -1,0 +1,47 @@
+﻿ΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉ
+  BENEFITS FINDER ΓÇö RELIABILITY REPORT
+  Run date: 2026-06-15 19:20 UTC
+  Seed: 42 | Cases: 100
+  HUD API: REMOVED | ZIP lookup: zipcodes library
+ΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉ
+
+OVERALL
+  Total cases:     100
+  Passed:          100
+  Failed:          0
+  Reliability:     100.0%
+
+BY INVARIANT
+  HTTP 200 (no 500)           100/100  100.0%
+  Schema valid                100/100  100.0%
+  All invariants pass         100/100  100.0%
+
+LOCATION RESOLUTION
+  ZIPs with known state:       52/100
+  ZIPs unknown (federal only): 48/100
+  Avg programs per response:   8.9
+
+HUD CATALOG (links kept, API removed)
+  low_income+benefits cases:   0
+  Section8/PublicHousing OK:   0/1
+
+PYTEST SUITE                  109/109  100.0%
+
+INVALID INPUT BATCH             4/4  100.0%
+
+FAILURES (0)
+
+VERDICT: Production-ready for Play internal testing
+ΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉ
+
+.\.venv\Scripts\python : Traceback (most recent call last):
+At C:\Users\Hasani Williams\AppData\Local\Temp\ps-script-4986d2f3-095e-4fa2-a582-a77dd1637037.ps1:112 char:1
++ .\.venv\Scripts\python scripts\reliability_report.py 2>&1 | Out-File  ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "C:\Users\Hasani Williams\Projects\benefits-finder\backend\scripts\reliability_report.py", line 86, in <module>
+    open('reliability-report.txt','w',encoding='utf-8').write(report)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [Errno 13] Permission denied: 'reliability-report.txt'

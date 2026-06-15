@@ -1,0 +1,7 @@
+# Android Studio default on Windows:
+# sdk.dir=C\:\\Users\\YourName\\AppData\\Local\\Android\\Sdk
+#
+# Desktop SDK (setup-desktop-sdk.ps1):
+# sdk.dir=C\:\\Users\\YourName\\Desktop\\Android\\Sdk
+
+sdk.dir=C\:\\Users\\YourName\\Desktop\\Android\\Sdk

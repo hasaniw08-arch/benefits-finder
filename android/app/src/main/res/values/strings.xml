@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">Benefits Finder</string>
+    <string name="zip_hint">Enter ZIP code</string>
+    <string name="search">Search</string>
+    <string name="eligibility_filters">Eligibility filters</string>
+    <string name="veteran">Veteran</string>
+    <string name="disabled">Disabled</string>
+    <string name="low_income">Low income</string>
+    <string name="unemployed">Unemployed</string>
+    <string name="available_services">Available services</string>
+    <string name="no_results">No programs match your filters in this area.</string>
+    <string name="invalid_zip">Enter a valid 5-digit ZIP code.</string>
+    <string name="disclaimer">This app provides information only, not legal or benefits advice. Verify eligibility on official government sites.</string>
+    <string name="tab_benefits">Benefits</string>
+    <string name="tab_pay">Pay</string>
+    <string name="tab_compensation">Compensation</string>
+    <string name="tab_medical">Medical</string>
+    <string name="loading">Loading benefits…</string>
+    <string name="error_loading">Unable to load benefits. Check your connection and try again.</string>
+    <string name="tag_filter_hint">Tap a tag to toggle that eligibility filter.</string>
+    <string name="nearby_facilities">Nearby VA facilities</string>
+    <string name="view_facility">View facility website</string>
+    <string name="facility_distance">%.1f miles away</string>
+    <string name="font_license_link">Source Sans 3 font license (OFL)</string>
+    <string name="font_license_title">Source Sans 3 — Open Font License</string>
+    <string name="close">Close</string>
+</resources>
